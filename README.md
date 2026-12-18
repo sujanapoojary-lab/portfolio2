@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sujana's Personal Portfolio Website
 
-## Getting Started
+## About the Project
 
-First, run the development server:
+This is my personal portfolio website developed using Next.js, React, TypeScript, and CSS. It showcases my profile, education, technical skills, projects, achievements, and contact information.
+
+## Live Website
+
+https://portfolio2-psi-self.vercel.app/
+
+## GitHub Repository
+
+https://github.com/sujanapoojary-lab/portfolio2
+
+## Features
+
+- Responsive personal portfolio website
+- Home section with profile photograph
+- About Me section
+- Technical Skills
+- Projects showcase
+- Education details
+- Experience section
+- Achievements
+- Contact information
+- Resume download
+
+## Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- HTML
+- CSS
+- Git
+- GitHub
+- Vercel
+
+## Project Structure
+
+```text
+portfolio2/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── public/
+│   ├── profile.jpg
+│   └── resume.pdf
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sujanapoojary-lab/portfolio2.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd portfolio2
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+The portfolio website is deployed using Vercel.
 
-To learn more about Next.js, take a look at the following resources:
+Live URL: https://portfolio2-psi-self.vercel.app/
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Sujana Poojary**
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: https://github.com/sujanapoojary-lab
