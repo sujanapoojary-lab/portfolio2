@@ -13,13 +13,13 @@ const projects = [
   },
   {
     title: "Blood Donation & Emergency Donor Finder",
-    description: "A web application to to help people quickly find blood donors based on their blood group and location.",
+    description: "A web application to  help people quickly find blood donors based on their blood group and location.",
     tech: "HTML, CSS, JavaScript, Node.js, Express.js",
     link: "https://github.com/sujanapoojary-lab/blood-donation.git"
   },
   {
     title: "food-fest-2026",
-    description: "A weather application that displays current weather information.",
+    description: "A web application for a food festival that allows users to explore different cuisines, view menus, and make reservations.",
     tech: "React, API, CSS",
     link: "https://github.com/sujanapoojary-lab/food-fest-2026.git"
   }
